@@ -1,0 +1,20 @@
+{
+  "name": "capacitacionv2",
+  "lockfileVersion": 3,
+  "requires": true,
+  "packages": {},
+  "devDependencies": {
+    "autoprefixer": "^10.5.4",
+    "postcss": "^8.5.26",
+    "tailwindcss": "^4.3.3"
+  },
+  "dependencies": {
+    "@emailjs/browser": "^4.4.1",
+    "@phosphor-icons/react": "^2.1.10",
+    "clsx": "^2.1.1",
+    "framer-motion": "^13.1.0",
+    "react-hook-form": "^7.85.0",
+    "tailwind-merge": "^3.6.0",
+    "zod": "^4.4.3"
+  }
+}
